@@ -1,0 +1,2 @@
+openai>=1.30
+azure-storage-blob>=12.19

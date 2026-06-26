@@ -1,0 +1,9 @@
+{
+  "name": "ppt-agent-runtime",
+  "version": "0.1.0",
+  "description": "pptxgenjs runtime for the PPT generation agent (Node side)",
+  "private": true,
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
